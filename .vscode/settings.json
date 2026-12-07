@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": {
+        "include": [
+            "C:/Users/ai2sa/Downloads/javafx-sdk-25.0.4/lib/*.jar"
+        ],
+        "exclude": [
+            "C:/Users/ai2sa/Downloads/javafx-sdk-25.0.4/lib/javafx-swt.jar"
+        ]
+    }
+}
